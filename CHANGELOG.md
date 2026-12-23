@@ -2,7 +2,7 @@
 
 All notable changes to **Ridulian (`ridulian-pdf`)** are documented in this file.
 
-## [1.1.0] — 2026-12-03
+## [1.1.0] — 2026-12-22
 
 - Renamed from `vellum-pdf` to `ridulian-pdf` (**Ridulian**). No breaking API changes.
 - Renamed source entrypoints to `ridulian.mjs` and `ridulian.d.mts` while retaining the `./dom-pdf.mjs` package export path for backward compatibility.
